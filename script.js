@@ -1,10 +1,10 @@
  function calculateArea() {
             // Get the radius from the user using the prompt() function
-           let radius = prompt("Enter the radius of the circle:");
+         //  let radius = prompt("Enter the radius of the circle:");
 		     
 	        let sum;
 
-			 sum =  Math.round( Math.pi * radius*radius );
+			 sum =  ( Math.pi * radius*radius ).tofixed;
 	         // console.log(sum);
 			 return sum
             // write you code here and display the result to the user
