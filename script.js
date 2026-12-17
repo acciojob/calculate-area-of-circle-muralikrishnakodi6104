@@ -4,7 +4,8 @@
 		     
 	        let sum;
 
-			 sum =  (Math.pi * Math.pow(radius,2)).tofixed;
+			 sum =  Math.PI * radius * radius;
+	 
 	         // console.log(sum);
 			 // return sum
 			 console.log("The area of the circle with radius" + radius +"is "+ sum)
