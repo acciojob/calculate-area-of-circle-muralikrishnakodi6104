@@ -4,9 +4,9 @@
 		     
 	        let sum;
 
-			 sum =  Math.pi * Math.round(radius*radius).tofixed;
+			 sum =  Math.pi * (Math.round(radius)*Math.round(radius)).tofixed;
 	         // console.log(sum);
-			 return sum
+			 // return sum
             // write you code here and display the result to the user
            
 }
