@@ -4,7 +4,7 @@
 		     
 	        let sum;
 
-			 sum =  ( Math.pi * radius*radius ).tofixed;
+			 sum =  Math.pi * Math.round(radius*radius).tofixed;
 	         // console.log(sum);
 			 return sum
             // write you code here and display the result to the user
