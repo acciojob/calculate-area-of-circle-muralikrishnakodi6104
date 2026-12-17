@@ -1,6 +1,6 @@
  function calculateArea() {
             // Get the radius from the user using the prompt() function
-          //let radius = parseFloat(prompt("Enter the radius of the circle:"));
+         let radius = parseFloat(prompt("Enter the radius of the circle:"));
 		     
 	        let sum;
 
@@ -8,7 +8,7 @@
 	         let x = sum.toFixed(2);
 	         // console.log(sum);
 			 // return sum
-			 console.log("The area of the circle with radius" + radius +"is "+ x)
+			 document.getElementById("result").textContext =  "The area of the circle with radius" + radius +"is "+ x)
             // write you code here and display the result to the user
            
 }
